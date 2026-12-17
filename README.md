@@ -2,7 +2,7 @@
 
 ![Luzes natalinas RGB em pixel art](assets/pixel-lights.svg)
 
-# Nicolas Moraes
+<img src="assets/root-access.svg" width="960" alt="Nicolas Moraes — Root Access">
 
 **BACK-END DEVELOPER // CHRISTMAS EDITION**
 
