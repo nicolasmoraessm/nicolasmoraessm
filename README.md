@@ -4,8 +4,6 @@
 
 <img src="assets/root-access.svg" width="960" alt="Nicolas Moraes — Root Access">
 
-**BACK-END DEVELOPER // CHRISTMAS EDITION**
-
 `> developer.exe initialized · christmas_mode = true`
 
 [LinkedIn](https://www.linkedin.com/in/nicolas-moraes-215268234/) · [GitHub](https://github.com/nicolasmoraessm)
