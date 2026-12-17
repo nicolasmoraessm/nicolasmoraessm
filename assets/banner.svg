@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" role="img" aria-labelledby="title desc">
+<title id="title">Nicolas Moraes — Back-End Developer</title>
+<desc id="desc">Dark violet banner for a software developer specializing in Java and Spring Boot.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1019"/><stop offset="1" stop-color="#201333"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b49bea" stroke-opacity=".08"/></pattern>
+</defs>
+<rect x="1" y="1" width="958" height="258" rx="18" fill="url(#bg)" stroke="#493660" stroke-width="2"/>
+<rect x="2" y="2" width="956" height="256" rx="17" fill="url(#grid)"/>
+<path d="M702 30H912V232H702" fill="none" stroke="#7952c1" stroke-opacity=".32"/>
+<path d="M765 80L727 130 765 180M845 80L883 130 845 180M823 76L787 184" stroke="#ad89fc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="48" y="45" width="44" height="4" rx="2" fill="#a78bfa"/>
+<text x="48" y="77" font-family="Verdana,Arial,sans-serif" font-size="13" letter-spacing="4" fill="#c4b5fd">SOFTWARE DEVELOPMENT</text>
+<text x="44" y="137" font-family="Verdana,Arial,sans-serif" font-size="51" font-weight="700" fill="#f8fafc">Nicolas Moraes</text>
+<text x="48" y="174" font-family="Verdana,Arial,sans-serif" font-size="21" fill="#d5c6ee">Back-End Developer · Java &amp; Spring Boot</text>
+<text x="48" y="218" font-family="Verdana,Arial,sans-serif" font-size="14" fill="#a9a6b7">APIs / SOFTWARE ARCHITECTURE / CONTINUOUS LEARNING</text>
+</svg>
