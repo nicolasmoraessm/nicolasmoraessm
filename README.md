@@ -1,18 +1,24 @@
 <div align="center">
 
-![Nicolas Moraes — Back-End Developer](assets/banner.svg)
+![Luzes natalinas RGB em pixel art](assets/pixel-lights.svg)
+
+<img src="assets/root-access.svg" width="960" alt="Nicolas Moraes — Root Access">
+
+`> developer.exe initialized · christmas_mode = true`
 
 [LinkedIn](https://www.linkedin.com/in/nicolas-moraes-215268234/) · [GitHub](https://github.com/nicolasmoraessm)
 
+<img src="assets/pixel-hacker-cat.svg" width="640" alt="Gato programador em pixel art, com gorro de Natal, terminal verde, árvore iluminada e energético">
+
 </div>
 
-## Sobre mim
+## 🎄 Sobre mim
 
 Desenvolvedor Back-End com experiência em tecnologia no setor de seguros, integrações de sistemas, bancos de dados e processamento de informações.
 
 Busco desenvolver aplicações seguras, confiáveis e de fácil manutenção, com foco no ecossistema Java e nas boas práticas de engenharia de software.
 
-## Tecnologias
+## ⚡ Technology stack
 
 | Área | Stack |
 | --- | --- |
@@ -21,18 +27,18 @@ Busco desenvolver aplicações seguras, confiáveis e de fácil manutenção, co
 | Banco de dados | SQL · Informix · PostgreSQL |
 | Ferramentas | Git · Postman · JMeter · Datadog |
 
-## Em desenvolvimento
+## 🎁 Current mission
 
-- Portfólio profissional em Angular
+`> building...` **Portfólio profissional em Angular**
 
-## Projetos
-
-Meu portfólio de projetos está em construção. Os repositórios serão publicados conforme sua implementação e documentação.
-
----
+## 🐍 Contribution Snake
 
 <div align="center">
 
-Building secure and reliable software.
+![Cobrinha de contribuições do GitHub](https://raw.githubusercontent.com/nicolasmoraessm/nicolasmoraessm/output/snake.svg)
+
+![Luzes natalinas RGB em pixel art](assets/pixel-lights.svg)
+
+`Powered by Java, cats and Christmas lights.`
 
 </div>
