@@ -14,7 +14,7 @@
 
 ## 🎄 Sobre mim
 
-Desenvolvedor Back-End com experiência em tecnologia no setor de seguros, integrações de sistemas, bancos de dados e processamento de informações.
+Desenvolvedor Full Stack com experiência em tecnologia no setor de seguros, integrações de sistemas, bancos de dados e processamento de informações.
 
 Busco desenvolver aplicações seguras, confiáveis e de fácil manutenção, com foco no ecossistema Java e nas boas práticas de engenharia de software.
 
