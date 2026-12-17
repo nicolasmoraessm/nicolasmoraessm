@@ -1,0 +1,62 @@
+name: Contribution Snake
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/contribution-snake.yml'
+
+permissions: {}
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Generate real contribution animation
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: nicolasmoraessm
+          outputs: dist/snake.svg?palette=github-dark&color_snake=%23b47aff&color_dots=%23161b22,%23104a37,%231b8353,%2339d353,%2395ffbb
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Upload generated SVG
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: contribution-snake
+          path: dist/snake.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Download generated SVG
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: contribution-snake
+          path: dist
+      - name: Publish only the SVG to output
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          test -s dist/snake.svg
+          sha=$(gh api "repos/$REPO/contents/snake.svg?ref=output" --jq '.sha')
+          gh api --method PUT "repos/$REPO/contents/snake.svg" \
+            -f branch=output \
+            -f message="chore: refresh contribution snake" \
+            -f sha="$sha" \
+            -f content="$(base64 -w0 dist/snake.svg)" >/dev/null
