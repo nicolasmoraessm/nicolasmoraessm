@@ -8,7 +8,7 @@
 <a href="https://www.linkedin.com/in/nicolas-moraes-215268234/"><img src="assets/social-horizontal-linkedin.svg" width="32%" alt="01 — LinkedIn — Professional network"></a><a href="https://github.com/nicolasmoraessm?tab=repositories"><img src="assets/social-horizontal-github.svg" width="32%" alt="02 — GitHub — Projects and source code"></a><img src="assets/social-horizontal-email.svg" width="32%" alt="03 — Email — Direct contact (address pending confirmation)"><br>
 <img src="assets/social-horizontal-footer.svg" width="960" alt="root@social:~$">
 
-<img src="assets/christmas-hacker.png" width="960" alt="Christmas hacker workspace pixel art">
+<img src="assets/christmas-hacker-integrated.svg" width="960" alt="Christmas hacker workspace pixel art">
 
 </div>
 
