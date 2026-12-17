@@ -8,8 +8,7 @@
 <a href="https://www.linkedin.com/in/nicolas-moraes-215268234/"><img src="assets/social-horizontal-linkedin.svg" width="32%" alt="01 — LinkedIn — Professional network"></a><a href="https://github.com/nicolasmoraessm?tab=repositories"><img src="assets/social-horizontal-github.svg" width="32%" alt="02 — GitHub — Projects and source code"></a><img src="assets/social-horizontal-email.svg" width="32%" alt="03 — Email — Direct contact (address pending confirmation)"><br>
 <img src="assets/social-horizontal-footer.svg" width="960" alt="root@social:~$">
 
-<img src="assets/tokyo-header.svg" width="98%" alt="~/workspace/tokyo"><br>
-<img src="assets/tokyo-terminal.svg" width="32.666%" alt="Workspace terminal"><img src="assets/midnight-tokyo-sem-quadro.gif" width="65.333%" alt="Midnight Tokyo Christmas animated pixel art">
+<img src="assets/tokyo-unified.gif" width="960" alt="Midnight Tokyo — animated Christmas workspace">
 
 </div>
 
