@@ -24,9 +24,6 @@ Busco desenvolver aplicações seguras, confiáveis e de fácil manutenção, co
 ## Em desenvolvimento
 
 - Portfólio profissional em Angular
-- Arquitetura de software e SOLID
-- Segurança de aplicações e testes automatizados
-- Docker, Cloud e GitHub Actions (CI/CD)
 
 ## Projetos
 
