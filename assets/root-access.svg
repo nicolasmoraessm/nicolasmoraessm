@@ -8,7 +8,7 @@
 @media(prefers-reduced-motion:reduce){.cursor,.reveal{animation:none}}
 </style>
 <defs><pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#50ff85" opacity=".035"/></pattern><clipPath id="name"><rect class="reveal" x="40" y="122" width="880" height="84" style="transform-origin:40px 122px"/></clipPath></defs>
-<rect x="3" y="3" width="954" height="336" rx="12" fill="#080f0b" stroke="#27663e" stroke-width="3"/>
+<rect x="1.5" y="3" width="957" height="336" rx="12" fill="#080f0b" stroke="#27663e" stroke-width="3"/>
 <path d="M15 4H945Q956 4 956 15V62H4V15Q4 4 15 4" fill="#14231b"/>
 <circle cx="34" cy="32" r="9" fill="#ff5f56"/><circle cx="64" cy="32" r="9" fill="#ffbd2e"/><circle cx="94" cy="32" r="9" fill="#27c93f"/>
 <g font-family="monospace">
