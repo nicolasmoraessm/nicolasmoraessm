@@ -4,11 +4,11 @@
 
 <img src="assets/root-access.svg" width="960" alt="Nicolas Moraes — Root Access">
 
-<img src="assets/social-menu-header.svg" width="460" alt="$ ls ./connections"><br>
-<a href="https://www.linkedin.com/in/nicolas-moraes-215268234/"><img src="assets/social-menu-linkedin.svg" width="460" alt="01 — LinkedIn — Professional network"></a><br>
-<a href="https://github.com/nicolasmoraessm?tab=repositories"><img src="assets/social-menu-github.svg" width="460" alt="02 — GitHub — Projects and source code"></a><br>
-<img src="assets/social-menu-email.svg" width="460" alt="03 — Email — Direct contact (address pending confirmation)"><br>
-<img src="assets/social-menu-footer.svg" width="460" alt="root@social:~$">
+<img src="assets/social-menu-header.svg" width="640" alt="$ ls ./connections"><br>
+<a href="https://www.linkedin.com/in/nicolas-moraes-215268234/"><img src="assets/social-menu-linkedin.svg" width="640" alt="01 — LinkedIn — Professional network"></a><br>
+<a href="https://github.com/nicolasmoraessm?tab=repositories"><img src="assets/social-menu-github.svg" width="640" alt="02 — GitHub — Projects and source code"></a><br>
+<img src="assets/social-menu-email.svg" width="640" alt="03 — Email — Direct contact (address pending confirmation)"><br>
+<img src="assets/social-menu-footer.svg" width="640" alt="root@social:~$">
 
 <img src="assets/christmas-workspace.svg" width="960" alt="Workspace natalino animado com gato programador, terminal verde, neve e luzes RGB">
 
