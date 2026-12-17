@@ -4,11 +4,10 @@
 
 <img src="assets/root-access.svg" width="960" alt="Nicolas Moraes — Root Access">
 
-`> developer.exe initialized · christmas_mode = true`
+<a href="https://www.linkedin.com/in/nicolas-moraes-215268234/"><img src="assets/command-linkedin.svg" width="960" alt="nicolas@terminal:~$ open linkedin — abrir LinkedIn"></a><br>
+<a href="https://github.com/nicolasmoraessm"><img src="assets/command-github.svg" width="960" alt="nicolas@terminal:~$ open github — abrir GitHub"></a>
 
-[LinkedIn](https://www.linkedin.com/in/nicolas-moraes-215268234/) · [GitHub](https://github.com/nicolasmoraessm)
-
-<img src="assets/pixel-hacker-cat.svg" width="640" alt="Gato programador em pixel art, com gorro de Natal, terminal verde, árvore iluminada e energético">
+<img src="assets/christmas-workspace.svg" width="960" alt="Workspace natalino animado com gato programador, terminal verde, neve e luzes RGB">
 
 </div>
 
