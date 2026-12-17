@@ -37,7 +37,7 @@ Busco desenvolver aplicações seguras, confiáveis e de fácil manutenção, co
 
 ![Cobrinha de contribuições do GitHub](https://raw.githubusercontent.com/nicolasmoraessm/nicolasmoraessm/output/snake.svg)
 
-<img src="assets/pixel-lights.svg" width="100%" alt="Luzes natalinas RGB em pixel art">
+![Luzes natalinas RGB em pixel art](assets/pixel-lights.svg)
 
 `Powered by Java, neon and Christmas lights.`
 
